@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" fill="none">
+  <rect x="28" y="14" width="54" height="68" rx="2" stroke="#F4F1EB" stroke-width="2"/>
+  <path d="M46 64V32h16.5c10 0 16.5 5.6 16.5 14 0 5.9-3.4 10.2-8.8 12.1L80 64H67l-8.1-5.1h-2.9V64H46zm10-12.8h6.1c4.2 0 6.6-1.9 6.6-5.2s-2.4-5.2-6.6-5.2H56v10.4z" fill="#F4F1EB"/>
+  <text x="104" y="40" fill="#F4F1EB" font-size="11" font-family="Georgia, 'Times New Roman', serif" letter-spacing="2.5">ROLLS-ROYCE</text>
+  <text x="104" y="62" fill="#F4F1EB" font-size="21" font-family="Georgia, 'Times New Roman', serif" letter-spacing="1.1">MOTOR CARS</text>
+</svg>
